@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jace — AI Builder · Researcher · Travel Curator</title>
+  <meta name="description" content="Personal site of Jace: vibe-coded AI products, bespoke high-end China travel, and the Jaceai video channel.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <nav class="nav">
+    <a class="nav-brand" href="#top">Jace</a>
+    <div class="nav-links">
+      <a href="#about" data-i18n="nav_about"></a>
+      <a href="#products" data-i18n="nav_products"></a>
+      <a href="#travel" data-i18n="nav_travel"></a>
+      <a href="#videos" data-i18n="nav_videos"></a>
+      <a href="#contact" data-i18n="nav_contact"></a>
+    </div>
+    <button id="lang-toggle" class="lang-toggle" aria-label="Switch language">中文</button>
+  </nav>
+
+  <header class="hero" id="top">
+    <p class="hero-kicker" data-i18n="hero_kicker"></p>
+    <h1 class="hero-title" data-i18n="hero_title"></h1>
+    <p class="hero-sub" data-i18n="hero_sub"></p>
+    <div class="hero-cta">
+      <a class="btn btn-primary" href="#products" data-i18n="hero_cta_products"></a>
+      <a class="btn btn-ghost" href="#contact" data-i18n="hero_cta_contact"></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section" id="about">
+      <div class="section-label" data-i18n="about_label"></div>
+      <h2 data-i18n="about_title"></h2>
+      <div class="about-grid">
+        <p class="about-lead" data-i18n="about_lead"></p>
+        <ul class="about-facts" id="about-facts"></ul>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-label" data-i18n="products_label"></div>
+      <h2 data-i18n="products_title"></h2>
+      <p class="section-intro" data-i18n="products_intro"></p>
+      <div class="card-grid" id="product-grid"></div>
+    </section>
+
+    <section class="section section-feature" id="travel">
+      <div class="section-label" data-i18n="travel_label"></div>
+      <h2 data-i18n="travel_title"></h2>
+      <p class="section-intro" data-i18n="travel_intro"></p>
+      <div class="travel-points" id="travel-points"></div>
+      <blockquote class="travel-quote" data-i18n="travel_quote"></blockquote>
+      <a class="btn btn-primary" href="#contact" data-i18n="travel_cta"></a>
+    </section>
+
+    <section class="section" id="videos">
+      <div class="section-label" data-i18n="videos_label"></div>
+      <h2 data-i18n="videos_title"></h2>
+      <p class="section-intro" data-i18n="videos_intro"></p>
+      <div class="video-grid" id="video-grid"></div>
+      <p class="videos-more">
+        <a id="channel-link" href="#" target="_blank" rel="noopener" data-i18n="videos_more"></a>
+      </p>
+    </section>
+
+    <section class="section section-contact" id="contact">
+      <div class="section-label" data-i18n="contact_label"></div>
+      <h2 data-i18n="contact_title"></h2>
+      <p class="section-intro" data-i18n="contact_intro"></p>
+      <a class="btn btn-primary" id="contact-email" href="#" data-i18n="contact_cta"></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span data-i18n="footer_text"></span>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
